@@ -1,0 +1,7 @@
+maize -> https://d8j0ntlcm91z4.cloudfront.net/user_3DEVIpYe0dPlbGazoemUwzp10W9/hf_20260619_215119_c1f53ec2-b5ed-4439-a79f-c51d235e2502.png
+potatoes -> https://d8j0ntlcm91z4.cloudfront.net/user_3DEVIpYe0dPlbGazoemUwzp10W9/hf_20260619_215226_84d846fc-4fbc-4352-9f79-51d128ae97a0.png
+avocado -> https://d8j0ntlcm91z4.cloudfront.net/user_3DEVIpYe0dPlbGazoemUwzp10W9/hf_20260619_215333_eaa83d4f-e290-4a9e-8fd3-a928de0445d3.png
+french-beans -> https://d8j0ntlcm91z4.cloudfront.net/user_3DEVIpYe0dPlbGazoemUwzp10W9/hf_20260619_215428_0ec85347-0c8a-470d-84f7-83590a9bdff7.png
+cabbage -> https://d8j0ntlcm91z4.cloudfront.net/user_3DEVIpYe0dPlbGazoemUwzp10W9/hf_20260619_215531_d182df97-7d71-4c2b-af15-dbd34b2da1cc.png
+onions -> https://d8j0ntlcm91z4.cloudfront.net/user_3DEVIpYe0dPlbGazoemUwzp10W9/hf_20260619_215635_33c4727d-18b2-4345-bc34-1cd1ce9f77bd.png
+mango -> https://d8j0ntlcm91z4.cloudfront.net/user_3DEVIpYe0dPlbGazoemUwzp10W9/hf_20260619_215748_5ceee07f-c939-456a-8fae-66139d1deb45.png
